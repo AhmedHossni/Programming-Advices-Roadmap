@@ -296,7 +296,3 @@ SELECT ID, FirstName, LastName FROM Employees WHERE FirstName LIKE '[M-Z]%' ORDE
 SELECT ID, FirstName, LastName FROM Employees WHERE FirstName LIKE '%[nd]' ORDER BY FirstName
 
 SELECT ID, FirstName, LastName FROM Employees WHERE FirstName LIKE '[^A-F]%' ORDER BY FirstName
-
-
-
-
