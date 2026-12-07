@@ -49,6 +49,7 @@
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
     <Compile Include="Repo.cs" />
+    <Compile Include="SortedDictionaryExercises.cs" />
     <Compile Include="SortedListExercises.cs" />
     <Compile Include="SortedSetExercises.cs" />
   </ItemGroup>
