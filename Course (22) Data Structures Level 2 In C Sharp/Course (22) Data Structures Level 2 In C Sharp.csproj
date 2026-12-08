@@ -47,6 +47,7 @@
     <Compile Include="DictionaryExercises.cs" />
     <Compile Include="HashSetExercises.cs" />
     <Compile Include="ListExercises.cs" />
+    <Compile Include="ObservableCollectionExercises.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
     <Compile Include="Repo.cs" />
