@@ -47,6 +47,7 @@
     <Compile Include="BitArrayExercises.cs" />
     <Compile Include="DictionaryExercises.cs" />
     <Compile Include="HashSetExercises.cs" />
+    <Compile Include="JaggedArrayExercises.cs" />
     <Compile Include="ListExercises.cs" />
     <Compile Include="ObservableCollectionExercises.cs" />
     <Compile Include="Program.cs" />
