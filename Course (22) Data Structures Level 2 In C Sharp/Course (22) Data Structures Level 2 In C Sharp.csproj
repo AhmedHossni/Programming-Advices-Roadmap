@@ -44,6 +44,7 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="ArrayListExercises.cs" />
+    <Compile Include="BitArrayExercises.cs" />
     <Compile Include="DictionaryExercises.cs" />
     <Compile Include="HashSetExercises.cs" />
     <Compile Include="ListExercises.cs" />
