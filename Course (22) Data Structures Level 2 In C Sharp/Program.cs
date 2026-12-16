@@ -8,6 +8,67 @@ namespace Course__22__Data_Structures_Level_2_In_C_Sharp
     {
         static void Main(string[] args)
         {
+            TestBinaryTree();
+        }
+
+        public static void TestBinaryTree()
+        {
+            Console.Title = "Test My Binary Tree";
+            BinaryTreeDS<string> binaryTreeDS = new BinaryTreeDS<string>();
+
+            binaryTreeDS.Insert("1");
+            binaryTreeDS.Insert("2");
+            binaryTreeDS.Insert("3");
+
+            binaryTreeDS.Insert("4");
+            binaryTreeDS.Insert("5");
+            binaryTreeDS.Insert("6");
+            binaryTreeDS.Insert("7");
+
+            binaryTreeDS.Insert("8");
+            binaryTreeDS.Insert("9");
+            binaryTreeDS.Insert("10");
+            binaryTreeDS.Insert("11");
+            binaryTreeDS.Insert("12");
+            binaryTreeDS.Insert("13");
+            binaryTreeDS.Insert("14");
+            binaryTreeDS.Insert("15");
+
+            binaryTreeDS.Insert("16");
+            binaryTreeDS.Insert("17");
+            binaryTreeDS.Insert("18");
+            binaryTreeDS.Insert("19");
+            binaryTreeDS.Insert("20");
+            binaryTreeDS.Insert("21");
+            binaryTreeDS.Insert("22");
+            binaryTreeDS.Insert("23");
+            binaryTreeDS.Insert("24");
+            binaryTreeDS.Insert("25");
+            binaryTreeDS.Insert("26");
+            binaryTreeDS.Insert("27");
+            binaryTreeDS.Insert("28");
+            binaryTreeDS.Insert("29");
+            binaryTreeDS.Insert("30");
+            binaryTreeDS.Insert("31");
+
+            binaryTreeDS.PrintBinaryTree();
+
+            Console.WriteLine("\n*******************************************");
+            Console.WriteLine("Pre-order Traversal :-");
+            binaryTreeDS.PreOrderTraversal();
+
+            Console.WriteLine("\n*******************************************");
+            Console.WriteLine("Post-order Traversal :-");
+            binaryTreeDS.PostOrderTraversal();
+            Console.WriteLine("\n*******************************************");
+            Console.WriteLine("In-Order Traversal :-");
+            binaryTreeDS.InOrderTraversal();
+
+            Console.ReadKey();
+        }
+
+        public static void TestGeneralTreeDS()
+        {
             Action<List<TreeNode>> AddChildren = (children) => {
                 children.Add(new TreeNode("Technical Skills", (tSkills) => {
                     tSkills.Add(new TreeNode("Databases", (dbSkills) => {
@@ -49,5 +110,6 @@ namespace Course__22__Data_Structures_Level_2_In_C_Sharp
 
             Console.ReadKey();
         }
+
     }
 }
